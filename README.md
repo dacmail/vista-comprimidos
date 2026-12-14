@@ -34,6 +34,9 @@ Si no funciona:
   ```bash
   xattr -dr com.apple.quarantine "/Applications/Vista de Comprimidos.app"
   ```
+- **Si deja de funcionar después de actualizar macOS**, abre la app una vez. Algunas
+  actualizaciones dan de baja la extensión (la app no está firmada por Apple) y al
+  abrirla se vuelve a registrar.
 
 ## Formatos
 
